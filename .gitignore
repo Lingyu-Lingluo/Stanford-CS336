@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Envs & secrets
+.env
+.venv/
+venv/
+env/
+
+# Editors / local
+.vscode/
+.idea/
+.uploads/
+
+# Training / experiment artifacts
+checkpoint/
+checkpoints/
+wandb/
+.torch_compile_cache/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.pickle
+*.pkl
+
+# Profiling
+*.nsys-rep
+*.sqlite
+
+# Datasets (too large for Git)
+OpenWebText/
+TinyStories_*.txt
+
+# Nested repo backup (see Assignment2/resources/assignment2-systems)
+.git.upstream/

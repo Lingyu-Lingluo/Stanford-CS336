@@ -1,0 +1,19 @@
+{
+  "impl": "naive",
+  "world_size": 2,
+  "model_size": "xl",
+  "n_params": 3406809600,
+  "n_tensors": 291,
+  "batch_size": 4,
+  "local_bs": 2,
+  "context_length": 512,
+  "warmup": 5,
+  "num_iters": 10,
+  "checkpoint_every": 32,
+  "peak_gib": 12.879419803619385,
+  "step_ms": 5539.103160426021,
+  "step_std": 73.27533690726482,
+  "comm_ms": 5171.070080623031,
+  "comm_std": 6.937958346516824,
+  "frac": 0.9335572800968227
+}
